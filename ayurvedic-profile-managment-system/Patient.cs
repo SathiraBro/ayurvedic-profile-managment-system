@@ -8,23 +8,27 @@ namespace ayurvedic_profile_managment_system
 {
     public class Patient
     {
-        public int p_id { get; set; }
-        public string p_name { get; set; }
-        public int p_age { get; set; }
-        public string p_gender { get; set; }
-        public int p_number { get; set; }
-        public string p_address { get; set; }
+        public int ID { get; private set; }
+        public string PatientName { get; set; }
+        public int PatientAge { get; set; }
+        public string PatientGender { get; set; }
+        public int PhoneNumber { get; set; }
+        public string PatientAddress { get; set; }
 
 
-        public Patient(int id,string name,int age,string gender,int number,string address)
+        public Patient(string name, int age, string gender, int number, string address)
         {
-            p_id = id;
-            p_name = name;
-            p_age = age;
-            p_gender = gender;
-            p_number = number;
-            p_address = address;
+            PatientName = name;
+            PatientAge = age;
+            PatientGender = gender;
+            PhoneNumber = number;
+            PatientAddress = address;
         }
 
+
+        public void SetID(int id)
+        {
+            ID = id;
+        }
     }
 }
