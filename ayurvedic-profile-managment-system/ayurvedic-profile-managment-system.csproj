@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{46FA3E06-63AB-407E-AE1C-3CCDE4A01630}</ProjectGuid>
+    <ProjectGuid>{3E03C1B3-F2A7-14E8-4FC4-F935EAF36F3F}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <RootNamespace>ayurvedic_profile_managment_system</RootNamespace>
     <AssemblyName>ayurvedic-profile-managment-system</AssemblyName>
