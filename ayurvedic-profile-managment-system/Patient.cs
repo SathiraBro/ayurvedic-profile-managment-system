@@ -12,11 +12,11 @@ namespace ayurvedic_profile_managment_system
         public string PatientName { get; set; }
         public int PatientAge { get; set; }
         public string PatientGender { get; set; }
-        public int PhoneNumber { get; set; }
+        public string PhoneNumber { get; set; }
         public string PatientAddress { get; set; }
 
 
-        public Patient(string name, int age, string gender, int number, string address)
+        public Patient(string name, int age, string gender, string number, string address)
         {
             PatientName = name;
             PatientAge = age;

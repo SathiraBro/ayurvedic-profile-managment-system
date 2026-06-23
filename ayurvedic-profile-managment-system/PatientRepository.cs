@@ -47,7 +47,7 @@ namespace ayurvedic_profile_managment_system
 
             foreach(DataRow row in dt.Rows)
             {
-                Patient patient = new Patient(row["p_name"].ToString(), Convert.ToInt32(row["p_age"]), row["p_gender"].ToString(), Convert.ToInt32(row["p_number"]), row["p_address"].ToString());
+                Patient patient = new Patient(row["p_name"].ToString(), Convert.ToInt32(row["p_age"]), row["p_gender"].ToString(), row["p_number"].ToString(), row["p_address"].ToString());
 
                 patient.SetID(Convert.ToInt32(row["ID"]));
 
@@ -57,7 +57,7 @@ namespace ayurvedic_profile_managment_system
             return patients;
         }
 
-        public void DeleteAccount(int id)
+        public void DeletePatient(int id)
         {
             Database db = new Database();
             SqlConnection con = db.GetConnection();
