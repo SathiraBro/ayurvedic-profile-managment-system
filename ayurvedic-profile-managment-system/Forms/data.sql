@@ -1,0 +1,22 @@
+INSERT INTO Patient (p_name, p_age, p_gender, p_number, p_address)
+VALUES
+('Kasun Perera', 25, 'Male', '0712345678', 'Negombo'),
+('Nimali Silva', 32, 'Female', '0771234567', 'Colombo'),
+('Saman Kumara', 45, 'Male', '0769876543', 'Gampaha'),
+('Anjali Fernando', 28, 'Female', '0754567890', 'Ja-Ela'),
+('Ruwan Jayasinghe', 39, 'Male', '0786543210', 'Kurunegala'),
+('Dilani Perera', 22, 'Female', '0711122233', 'Kandy'),
+('Chamara Silva', 34, 'Male', '0722233344', 'Matara'),
+('Sanduni Fernando', 27, 'Female', '0733344455', 'Kalutara'),
+('Nuwan Rajapaksha', 41, 'Male', '0744455566', 'Anuradhapura'),
+('Tharushi Senanayake', 30, 'Female', '0755566677', 'Ratnapura'),
+('Pradeep Kumara', 36, 'Male', '0766677788', 'Kurunegala'),
+('Ishara Perera', 24, 'Female', '0777788899', 'Negombo'),
+('Lakshan Silva', 29, 'Male', '0788899900', 'Colombo'),
+('Madhavi Fernando', 33, 'Female', '0701234567', 'Galle'),
+('Roshan Wickramasinghe', 47, 'Male', '0712341111', 'Kegalle'),
+('Nadeesha Jayawardena', 26, 'Female', '0723452222', 'Panadura'),
+('Charith Perera', 38, 'Male', '0734563333', 'Moratuwa'),
+('Sachini Silva', 31, 'Female', '0745674444', 'Wattala'),
+('Dinesh Fernando', 43, 'Male', '0756785555', 'Chilaw'),
+('Piumi Senarath', 21, 'Female', '0767896666', 'Badulla');

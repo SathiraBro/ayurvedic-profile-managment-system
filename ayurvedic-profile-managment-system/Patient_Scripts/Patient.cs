@@ -11,7 +11,7 @@ namespace ayurvedic_profile_managment_system
         public int ID { get; private set; }
         public string PatientName { get; set; }
         public int PatientAge { get; set; }
-        public string PatientGender { get; set; }
+        public string Gender { get; set; }
         public int PhoneNumber { get; set; }
         public string PatientAddress { get; set; }
 
@@ -20,7 +20,7 @@ namespace ayurvedic_profile_managment_system
         {
             PatientName = name;
             PatientAge = age;
-            PatientGender = gender;
+            Gender = gender;
             PhoneNumber = number;
             PatientAddress = address;
         }
