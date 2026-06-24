@@ -19,7 +19,7 @@ namespace ayurvedic_profile_managment_system
 
             cmd.Parameters.AddWithValue("@p_name", patient.PatientName);
             cmd.Parameters.AddWithValue("@p_age", patient.PatientAge);
-            cmd.Parameters.AddWithValue("@p_gender", patient.PatientGender);
+            cmd.Parameters.AddWithValue("@p_gender", patient.Gender);
             cmd.Parameters.AddWithValue("@p_number", patient.PhoneNumber);
             cmd.Parameters.AddWithValue("@p_address", patient.PatientAddress);
 
@@ -48,7 +48,7 @@ namespace ayurvedic_profile_managment_system
             cmd.Parameters.AddWithValue("@id", id);
             cmd.Parameters.AddWithValue("@p_name", patient.PatientName);
             cmd.Parameters.AddWithValue("@p_age", patient.PatientAge);
-            cmd.Parameters.AddWithValue("@p_gender", patient.PatientGender);
+            cmd.Parameters.AddWithValue("@p_gender", patient.Gender);
             cmd.Parameters.AddWithValue("@p_number", patient.PhoneNumber);
             cmd.Parameters.AddWithValue("@p_address", patient.PatientAddress);
 
@@ -89,7 +89,7 @@ namespace ayurvedic_profile_managment_system
 
             foreach(DataRow row in dt.Rows)
             {
-                Patient patient = new Patient(row["p_name"].ToString(), Convert.ToInt32(row["p_age"]), row["p_gender"].ToString(), row["p_number"].ToString(), row["p_address"].ToString());
+                Patient patient = new Patient(row["p_name"].ToString(), Convert.ToInt32(row["p_age"]), row["p_gender"].ToString(), Convert.ToInt32(row["p_number"]), row["p_address"].ToString());
 
                 patient.SetID(Convert.ToInt32(row["ID"]));
 

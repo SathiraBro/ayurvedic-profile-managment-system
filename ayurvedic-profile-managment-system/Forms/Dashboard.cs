@@ -1,4 +1,5 @@
-﻿using System;
+﻿using ayurvedic_profile_managment_system.Forms.Session;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -29,10 +30,24 @@ namespace ayurvedic_profile_managment_system
             pnlMain.Controls.Add(frm);
             frm.Show();
         }
+        private void SessionBtn_Click(object sender, EventArgs e)
+        {
+            pnlMain.Controls.Clear();
 
+            SessionForm frm = new SessionForm();
+            frm.TopLevel = false;
+            frm.FormBorderStyle = FormBorderStyle.None;
+            frm.Dock = DockStyle.Fill;
+
+            pnlMain.Controls.Add(frm);
+            frm.Show();
+
+        }
         private void CloseBtn_Click(object sender, EventArgs e)
         {
             this.Close();
         }
+
+
     }
 }

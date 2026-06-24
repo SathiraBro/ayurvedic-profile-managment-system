@@ -89,6 +89,7 @@
             this.SessionBtn.Text = "Session";
             this.SessionBtn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.SessionBtn.UseVisualStyleBackColor = false;
+            this.SessionBtn.Click += new System.EventHandler(this.SessionBtn_Click);
             // 
             // PatientBtn
             // 
