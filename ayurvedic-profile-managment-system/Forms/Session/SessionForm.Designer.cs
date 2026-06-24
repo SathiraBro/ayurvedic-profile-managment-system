@@ -28,14 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             this.label1 = new System.Windows.Forms.Label();
             this.SearchBtn = new System.Windows.Forms.Button();
             this.SearchBox = new System.Windows.Forms.TextBox();
             this.AddBtn = new System.Windows.Forms.Button();
             this.RemoveBtn = new System.Windows.Forms.Button();
-            this.UpdateBtn = new System.Windows.Forms.Button();
             this.SessionGridView = new System.Windows.Forms.DataGridView();
+            this.UpdateBtn = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.SessionGridView)).BeginInit();
             this.SuspendLayout();
             // 
@@ -108,6 +108,30 @@
             this.RemoveBtn.UseVisualStyleBackColor = false;
             this.RemoveBtn.Click += new System.EventHandler(this.RemoveBtn_Click);
             // 
+            // SessionGridView
+            // 
+            this.SessionGridView.AllowUserToAddRows = false;
+            this.SessionGridView.AllowUserToDeleteRows = false;
+            this.SessionGridView.AllowUserToResizeColumns = false;
+            this.SessionGridView.AllowUserToResizeRows = false;
+            this.SessionGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.SessionGridView.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
+            this.SessionGridView.BackgroundColor = System.Drawing.Color.White;
+            this.SessionGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.SessionGridView.Location = new System.Drawing.Point(61, 135);
+            this.SessionGridView.Name = "SessionGridView";
+            this.SessionGridView.ReadOnly = true;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.SessionGridView.RowHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            this.SessionGridView.Size = new System.Drawing.Size(895, 326);
+            this.SessionGridView.TabIndex = 7;
+            // 
             // UpdateBtn
             // 
             this.UpdateBtn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(33)))), ((int)(((byte)(150)))), ((int)(((byte)(243)))));
@@ -123,30 +147,6 @@
             this.UpdateBtn.TabIndex = 8;
             this.UpdateBtn.Text = "Update Session";
             this.UpdateBtn.UseVisualStyleBackColor = false;
-            // 
-            // SessionGridView
-            // 
-            this.SessionGridView.AllowUserToAddRows = false;
-            this.SessionGridView.AllowUserToDeleteRows = false;
-            this.SessionGridView.AllowUserToResizeColumns = false;
-            this.SessionGridView.AllowUserToResizeRows = false;
-            this.SessionGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
-            this.SessionGridView.AutoSizeRowsMode = System.Windows.Forms.DataGridViewAutoSizeRowsMode.AllCells;
-            this.SessionGridView.BackgroundColor = System.Drawing.Color.White;
-            this.SessionGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.SessionGridView.Location = new System.Drawing.Point(61, 135);
-            this.SessionGridView.Name = "SessionGridView";
-            this.SessionGridView.ReadOnly = true;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.SystemColors.WindowText;
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.SessionGridView.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
-            this.SessionGridView.Size = new System.Drawing.Size(895, 326);
-            this.SessionGridView.TabIndex = 7;
             // 
             // SessionForm
             // 
@@ -176,7 +176,7 @@
         private System.Windows.Forms.TextBox SearchBox;
         private System.Windows.Forms.Button AddBtn;
         private System.Windows.Forms.Button RemoveBtn;
-        private System.Windows.Forms.Button UpdateBtn;
         private System.Windows.Forms.DataGridView SessionGridView;
+        private System.Windows.Forms.Button UpdateBtn;
     }
 }

@@ -35,8 +35,8 @@
             this.label3 = new System.Windows.Forms.Label();
             this.Therapy = new System.Windows.Forms.ComboBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.dateTimePicker1 = new System.Windows.Forms.DateTimePicker();
-            this.dateTimePicker2 = new System.Windows.Forms.DateTimePicker();
+            this.SessionDate = new System.Windows.Forms.DateTimePicker();
+            this.SessionTime = new System.Windows.Forms.DateTimePicker();
             this.label4 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.SuspendLayout();
@@ -50,6 +50,7 @@
             this.AddPatientBtn.TabIndex = 23;
             this.AddPatientBtn.Text = "Add";
             this.AddPatientBtn.UseVisualStyleBackColor = true;
+            this.AddPatientBtn.Click += new System.EventHandler(this.AddPatientBtn_Click);
             // 
             // label6
             // 
@@ -67,7 +68,6 @@
             this.PatientName.Location = new System.Drawing.Point(29, 140);
             this.PatientName.Multiline = true;
             this.PatientName.Name = "PatientName";
-            this.PatientName.ReadOnly = true;
             this.PatientName.Size = new System.Drawing.Size(320, 25);
             this.PatientName.TabIndex = 13;
             // 
@@ -96,9 +96,16 @@
             this.Therapy.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Therapy.FormattingEnabled = true;
             this.Therapy.Items.AddRange(new object[] {
-            "Male",
-            "Female",
-            "Other"});
+            "Abhyanga",
+            "Shirodhara",
+            "Pinda Sweda",
+            "Nasyam",
+            "Vasti",
+            "Kati Vasti",
+            "Greeva Vasti",
+            "Janu Vast",
+            "Pizhichil",
+            "Steam Therapy"});
             this.Therapy.Location = new System.Drawing.Point(29, 263);
             this.Therapy.Name = "Therapy";
             this.Therapy.Size = new System.Drawing.Size(320, 29);
@@ -114,24 +121,24 @@
             this.label2.TabIndex = 24;
             this.label2.Text = "Date :";
             // 
-            // dateTimePicker1
+            // SessionDate
             // 
-            this.dateTimePicker1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateTimePicker1.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dateTimePicker1.Location = new System.Drawing.Point(101, 331);
-            this.dateTimePicker1.Name = "dateTimePicker1";
-            this.dateTimePicker1.Size = new System.Drawing.Size(122, 26);
-            this.dateTimePicker1.TabIndex = 25;
+            this.SessionDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.SessionDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.SessionDate.Location = new System.Drawing.Point(101, 331);
+            this.SessionDate.Name = "SessionDate";
+            this.SessionDate.Size = new System.Drawing.Size(122, 26);
+            this.SessionDate.TabIndex = 25;
             // 
-            // dateTimePicker2
+            // SessionTime
             // 
-            this.dateTimePicker2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dateTimePicker2.Format = System.Windows.Forms.DateTimePickerFormat.Time;
-            this.dateTimePicker2.Location = new System.Drawing.Point(103, 399);
-            this.dateTimePicker2.Name = "dateTimePicker2";
-            this.dateTimePicker2.ShowUpDown = true;
-            this.dateTimePicker2.Size = new System.Drawing.Size(122, 26);
-            this.dateTimePicker2.TabIndex = 27;
+            this.SessionTime.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.SessionTime.Format = System.Windows.Forms.DateTimePickerFormat.Time;
+            this.SessionTime.Location = new System.Drawing.Point(103, 399);
+            this.SessionTime.Name = "SessionTime";
+            this.SessionTime.ShowUpDown = true;
+            this.SessionTime.Size = new System.Drawing.Size(122, 26);
+            this.SessionTime.TabIndex = 27;
             // 
             // label4
             // 
@@ -159,9 +166,9 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(389, 529);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.dateTimePicker2);
+            this.Controls.Add(this.SessionTime);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.dateTimePicker1);
+            this.Controls.Add(this.SessionDate);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.AddPatientBtn);
             this.Controls.Add(this.label6);
@@ -185,8 +192,8 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.ComboBox Therapy;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.DateTimePicker dateTimePicker1;
-        private System.Windows.Forms.DateTimePicker dateTimePicker2;
+        private System.Windows.Forms.DateTimePicker SessionDate;
+        private System.Windows.Forms.DateTimePicker SessionTime;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Button button1;
     }

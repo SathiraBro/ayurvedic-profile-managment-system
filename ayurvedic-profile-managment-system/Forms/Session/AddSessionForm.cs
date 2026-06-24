@@ -12,9 +12,36 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 {
     public partial class AddSessionForm : Form
     {
+        public TherapySession newtherapySession;
         public AddSessionForm()
         {
             InitializeComponent();
+        }
+
+        private void AddPatientBtn_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                if(string.IsNullOrEmpty(PatientName.Text) || string.IsNullOrEmpty(Therapy.Text))
+                {
+                    MessageBox.Show("Fill all informations");
+                }
+                else
+                {
+                    newtherapySession = new TherapySession(PatientName.Text, Therapy.Text, SessionDate.Value.Date, SessionTime.Value.TimeOfDay);
+
+                    this.DialogResult = DialogResult.OK;
+                    this.Close();
+                }
+            }
+            catch (FormatException)
+            {
+                MessageBox.Show("Some values are wrong.Try Again");
+            }
+            catch (OverflowException)
+            {
+                MessageBox.Show("Some values are too long.Try Again");
+            }
         }
     }
 }

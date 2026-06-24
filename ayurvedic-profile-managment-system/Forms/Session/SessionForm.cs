@@ -48,7 +48,12 @@ namespace ayurvedic_profile_managment_system.Forms.Session
         private void AddBtn_Click(object sender, EventArgs e)
         {
             AddSessionForm addSessionForm = new AddSessionForm();
-            addSessionForm.ShowDialog();
+            if(addSessionForm.ShowDialog() == DialogResult.OK)
+            {
+                sessions.Add(addSessionForm.newtherapySession);
+                sessionRepository.InsertSession(addSessionForm.newtherapySession);
+            }
+            RefreshForm();
         }
     }
 }
