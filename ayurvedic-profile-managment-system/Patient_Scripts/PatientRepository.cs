@@ -31,7 +31,49 @@ namespace ayurvedic_profile_managment_system
             con.Close();
 
         }
+        public void UpdatePatient(int id, Patient patient)
+        {
+            Database db = new Database();
+            SqlConnection con = db.GetConnection();
 
+            SqlCommand cmd = new SqlCommand(
+                @"UPDATE Patient
+          SET p_name = @p_name,
+              p_age = @p_age,
+              p_gender = @p_gender,
+              p_number = @p_number,
+              p_address = @p_address
+          WHERE id = @id", con);
+
+            cmd.Parameters.AddWithValue("@id", id);
+            cmd.Parameters.AddWithValue("@p_name", patient.PatientName);
+            cmd.Parameters.AddWithValue("@p_age", patient.PatientAge);
+            cmd.Parameters.AddWithValue("@p_gender", patient.PatientGender);
+            cmd.Parameters.AddWithValue("@p_number", patient.PhoneNumber);
+            cmd.Parameters.AddWithValue("@p_address", patient.PatientAddress);
+
+            con.Open();
+            cmd.ExecuteNonQuery();
+            con.Close();
+        }
+
+        public DataTable SearchPatient(string name)
+        {
+            Database db = new Database();
+            SqlConnection con = db.GetConnection();
+
+            SqlCommand cmd = new SqlCommand(
+                "SELECT * FROM Patient WHERE p_name LIKE @name", con);
+
+            cmd.Parameters.AddWithValue("@name",name + "%");
+
+            SqlDataAdapter da = new SqlDataAdapter(cmd);
+            DataTable dt = new DataTable();
+
+            da.Fill(dt);
+
+            return dt;
+        }
         public List<Patient> GetPatients()
         {
             List<Patient> patients = new List<Patient>();
@@ -71,8 +113,6 @@ namespace ayurvedic_profile_managment_system
             con.Open();
             cmd.ExecuteNonQuery();
             con.Close();
-
-
         }
 
     }

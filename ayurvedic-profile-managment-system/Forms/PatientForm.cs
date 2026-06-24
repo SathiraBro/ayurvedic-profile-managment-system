@@ -54,8 +54,8 @@ namespace ayurvedic_profile_managment_system
 
         void RefreshForm()
         {
-
             PatientGridView.DataSource = null;
+            patients = patientRepository.GetPatients();
             PatientGridView.DataSource = patients;
         }
 
@@ -77,44 +77,30 @@ namespace ayurvedic_profile_managment_system
                 Color.White;
         }
 
-        private void StyleButton()
+        private void UpdateBtn_Click(object sender, EventArgs e)
         {
-            AddBtn.BackColor = ColorTranslator.FromHtml("#4CAF50");
+            UpdatePatientForm updatePatientForm = new UpdatePatientForm();
+            if (PatientGridView.SelectedRows.Count == 1)
+            {
+                Patient selecetedPatient = PatientGridView.SelectedRows[0].DataBoundItem as Patient;
+                updatePatientForm.GettingInfo(selecetedPatient);
+                patients.Remove(selecetedPatient);
 
-            AddBtn.FlatAppearance.MouseOverBackColor =
-                ColorTranslator.FromHtml("#66BB6A");
+                if(updatePatientForm.ShowDialog() == DialogResult.OK)
+                {
+                    patientRepository.UpdatePatient(selecetedPatient.ID, updatePatientForm.updatePatient);
+                   
+                }
 
-            AddBtn.FlatAppearance.MouseDownBackColor =
-                ColorTranslator.FromHtml("#388E3C");
-
-
-            UpdateBtn.BackColor = ColorTranslator.FromHtml("#2196F3");
-
-            UpdateBtn.FlatAppearance.MouseOverBackColor =
-                ColorTranslator.FromHtml("#42A5F5");
-
-            UpdateBtn.FlatAppearance.MouseDownBackColor =
-                ColorTranslator.FromHtml("#1976D2");
-
-
-
-            RemoveBtn.BackColor = ColorTranslator.FromHtml("#F44336");
-
-            RemoveBtn.FlatAppearance.MouseOverBackColor =
-                ColorTranslator.FromHtml("#EF5350");
-
-            RemoveBtn.FlatAppearance.MouseDownBackColor =
-                ColorTranslator.FromHtml("#D32F2F");
-
-
-            SearchBtn.BackColor = ColorTranslator.FromHtml("#FF9800");
-
-            SearchBtn.FlatAppearance.MouseOverBackColor =
-                ColorTranslator.FromHtml("#FFB74D");
-
-            SearchBtn.FlatAppearance.MouseDownBackColor =
-                ColorTranslator.FromHtml("#F57C00");
+            }
+            RefreshForm();
         }
 
+        private void SearchBtn_Click(object sender, EventArgs e)
+        {
+            string name = SearchBox.Text;
+
+            PatientGridView.DataSource = patientRepository.SearchPatient(name);
+        }
     }
 }
