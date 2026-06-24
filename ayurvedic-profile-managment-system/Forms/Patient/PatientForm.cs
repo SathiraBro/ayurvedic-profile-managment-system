@@ -49,6 +49,10 @@ namespace ayurvedic_profile_managment_system
                 patients.Remove(selecetedPatient);
                 patientRepository.DeletePatient(selecetedPatient.ID);
             }
+            else
+            {
+                MessageBox.Show("Please Select a row.");
+            }
             RefreshForm();
         }
 
@@ -92,6 +96,10 @@ namespace ayurvedic_profile_managment_system
                    
                 }
 
+            }
+            else
+            {
+                MessageBox.Show("Please Select a row.");
             }
             RefreshForm();
         }

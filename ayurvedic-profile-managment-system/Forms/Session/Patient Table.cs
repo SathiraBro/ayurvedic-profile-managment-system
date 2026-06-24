@@ -19,12 +19,12 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
         public Patient_Table()
         {
-            GridStyle();
             InitializeComponent();
         }
 
         private void Patient_Table_Load(object sender, EventArgs e)
         {
+            GridStyle();
             patients = patientRepository.GetPatients();
             PatientGridView.DataSource = patients;
         }
@@ -37,6 +37,10 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
                 this.DialogResult = DialogResult.OK;
                 this.Close();
+            }
+            else
+            {
+                MessageBox.Show("Please Select a row.");
             }
         }
 

@@ -68,6 +68,7 @@
             this.PatientName.Location = new System.Drawing.Point(29, 140);
             this.PatientName.Multiline = true;
             this.PatientName.Name = "PatientName";
+            this.PatientName.ReadOnly = true;
             this.PatientName.Size = new System.Drawing.Size(320, 25);
             this.PatientName.TabIndex = 13;
             // 

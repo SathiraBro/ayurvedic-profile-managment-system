@@ -30,6 +30,10 @@ namespace ayurvedic_profile_managment_system.Forms.Session
                 sessions.Remove(selecetedSession);
                 sessionRepository.DeleteSession(selecetedSession.SessionID);
             }
+            else
+            {
+                MessageBox.Show("Please Select a row.");
+            }
             RefreshForm();
         }
 
@@ -77,5 +81,25 @@ namespace ayurvedic_profile_managment_system.Forms.Session
                 Color.White;
         }
 
+        private void UpdateBtn_Click(object sender, EventArgs e)
+        {
+            UpdateSession updateSession = new UpdateSession();
+
+            if (SessionGridView.SelectedRows.Count == 1)
+            {
+                TherapySession selecetedSession = SessionGridView.SelectedRows[0].DataBoundItem as TherapySession;
+                updateSession.GettingInfo(selecetedSession);
+                if(updateSession.ShowDialog() == DialogResult.OK)
+                {
+                    sessionRepository.UpdateSession(selecetedSession.SessionID, updateSession.updateTherapySession); 
+                }
+
+            }
+            else
+            {
+                MessageBox.Show("Please Select a row.");
+            }
+            RefreshForm();
+        }
     }
 }

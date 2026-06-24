@@ -192,6 +192,12 @@
     <Compile Include="Forms\Session\SessionForm.Designer.cs">
       <DependentUpon>SessionForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Session\UpdateSession.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Session\UpdateSession.Designer.cs">
+      <DependentUpon>UpdateSession.cs</DependentUpon>
+    </Compile>
     <Compile Include="Patient_Scripts\PatientRepository.cs" />
     <Compile Include="Patient_Scripts\Patient.cs" />
     <Compile Include="Program.cs" />
@@ -221,6 +227,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Session\SessionForm.resx">
       <DependentUpon>SessionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Session\UpdateSession.resx">
+      <DependentUpon>UpdateSession.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

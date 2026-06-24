@@ -18,7 +18,26 @@ namespace ayurvedic_profile_managment_system
             InitializeComponent();
         }
 
+        private void Dashboard_Load(object sender, EventArgs e)
+        {
+            LoadPatientForm();
+        }
         private void PatientBtn_Click(object sender, EventArgs e)
+        {
+            LoadPatientForm();
+        }
+        private void SessionBtn_Click(object sender, EventArgs e)
+        {
+            LoadSessionForm();
+
+        }
+        private void CloseBtn_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+
+        void LoadPatientForm()
         {
             pnlMain.Controls.Clear();
 
@@ -30,7 +49,8 @@ namespace ayurvedic_profile_managment_system
             pnlMain.Controls.Add(frm);
             frm.Show();
         }
-        private void SessionBtn_Click(object sender, EventArgs e)
+
+        void LoadSessionForm()
         {
             pnlMain.Controls.Clear();
 
@@ -41,13 +61,7 @@ namespace ayurvedic_profile_managment_system
 
             pnlMain.Controls.Add(frm);
             frm.Show();
-
         }
-        private void CloseBtn_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
-
 
     }
 }
