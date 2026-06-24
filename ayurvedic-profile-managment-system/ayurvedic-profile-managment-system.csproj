@@ -180,6 +180,12 @@
     <Compile Include="Forms\Session\AddSessionForm.Designer.cs">
       <DependentUpon>AddSessionForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Session\Patient Table.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Session\Patient Table.Designer.cs">
+      <DependentUpon>Patient Table.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Session\SessionForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -209,6 +215,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Session\AddSessionForm.resx">
       <DependentUpon>AddSessionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Session\Patient Table.resx">
+      <DependentUpon>Patient Table.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Session\SessionForm.resx">
       <DependentUpon>SessionForm.cs</DependentUpon>

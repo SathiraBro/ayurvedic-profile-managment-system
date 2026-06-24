@@ -38,7 +38,7 @@
             this.SessionDate = new System.Windows.Forms.DateTimePicker();
             this.SessionTime = new System.Windows.Forms.DateTimePicker();
             this.label4 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.PatientSelect = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // AddPatientBtn
@@ -150,22 +150,23 @@
             this.label4.TabIndex = 26;
             this.label4.Text = "Time :";
             // 
-            // button1
+            // PatientSelect
             // 
-            this.button1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(29, 171);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(138, 27);
-            this.button1.TabIndex = 28;
-            this.button1.Text = "Select Patient";
-            this.button1.UseVisualStyleBackColor = true;
+            this.PatientSelect.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.PatientSelect.Location = new System.Drawing.Point(29, 171);
+            this.PatientSelect.Name = "PatientSelect";
+            this.PatientSelect.Size = new System.Drawing.Size(138, 27);
+            this.PatientSelect.TabIndex = 28;
+            this.PatientSelect.Text = "Select Patient";
+            this.PatientSelect.UseVisualStyleBackColor = true;
+            this.PatientSelect.Click += new System.EventHandler(this.PatientSelect_Click);
             // 
             // AddSessionForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(389, 529);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.PatientSelect);
             this.Controls.Add(this.SessionTime);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.SessionDate);
@@ -176,6 +177,8 @@
             this.Controls.Add(this.label3);
             this.Controls.Add(this.PatientName);
             this.Controls.Add(this.label1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "AddSessionForm";
             this.Text = "AddSessionForm";
             this.ResumeLayout(false);
@@ -195,6 +198,6 @@
         private System.Windows.Forms.DateTimePicker SessionDate;
         private System.Windows.Forms.DateTimePicker SessionTime;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button PatientSelect;
     }
 }

@@ -158,6 +158,8 @@
             this.Controls.Add(this.pnlMain);
             this.Controls.Add(this.pnlSideMenu);
             this.Controls.Add(this.pnlHeader);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "Dashboard";
             this.Text = "Dashboard";
             this.pnlHeader.ResumeLayout(false);

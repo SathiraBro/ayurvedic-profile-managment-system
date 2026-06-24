@@ -43,5 +43,14 @@ namespace ayurvedic_profile_managment_system.Forms.Session
                 MessageBox.Show("Some values are too long.Try Again");
             }
         }
+
+        private void PatientSelect_Click(object sender, EventArgs e)
+        {
+            Patient_Table patient_Table = new Patient_Table();
+            if(patient_Table.ShowDialog() == DialogResult.OK)
+            {
+                PatientName.Text = patient_Table.patientName.PatientName;
+            }
+        }
     }
 }

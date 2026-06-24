@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace ayurvedic_profile_managment_system.Forms.Session
@@ -16,6 +17,7 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
         private void SessionForm_Load(object sender, EventArgs e)
         {
+            GridStyle();
             sessions = sessionRepository.GetSessions();
             RefreshForm();
         }
@@ -55,5 +57,25 @@ namespace ayurvedic_profile_managment_system.Forms.Session
             }
             RefreshForm();
         }
+
+
+        void GridStyle()
+        {
+            SessionGridView.Font = new Font("Segoe UI", 11);
+            SessionGridView.ColumnHeadersDefaultCellStyle.Font =
+                new Font("Segoe UI", 12, FontStyle.Bold);
+            SessionGridView.RowTemplate.Height = 35;
+
+            SessionGridView.RowsDefaultCellStyle.BackColor = Color.White;
+            SessionGridView.AlternatingRowsDefaultCellStyle.BackColor =
+                ColorTranslator.FromHtml("#F5F5F5");
+
+            SessionGridView.EnableHeadersVisualStyles = false;
+            SessionGridView.ColumnHeadersDefaultCellStyle.BackColor =
+                ColorTranslator.FromHtml("#43A047");
+            SessionGridView.ColumnHeadersDefaultCellStyle.ForeColor =
+                Color.White;
+        }
+
     }
 }

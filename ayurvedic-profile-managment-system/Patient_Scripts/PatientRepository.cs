@@ -74,6 +74,7 @@ namespace ayurvedic_profile_managment_system
 
             return dt;
         }
+
         public List<Patient> GetPatients()
         {
             List<Patient> patients = new List<Patient>();
