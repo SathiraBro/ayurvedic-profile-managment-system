@@ -32,7 +32,7 @@ Run the SQL scripts located in the **Database** folder in the following order:
 
 These scripts will create the required database tables used by the application.
 
-##Step 4
+## Step 4
 
 Configure the Connection String
 
