@@ -32,21 +32,9 @@ Run the SQL scripts located in the **Database** folder in the following order:
 
 These scripts will create the required database tables used by the application.
 
-## Step 4
+##Step 4
 
-The **Queries** folder contains additional SQL queries used during development, including:
-
-- Searching patients
-- Updating patient records
-- Deleting patient records
-- Therapy-related queries
-- Other utility and testing queries
-
-These scripts are provided as references and are **not required** to set up the database.
-
----
-
-## Configure the Connection String
+Configure the Connection String
 
 Open `Database.cs` (or wherever your connection string is stored) and update it to match your SQL Server configuration.
 
