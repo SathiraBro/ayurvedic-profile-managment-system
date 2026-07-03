@@ -52,5 +52,20 @@ namespace ayurvedic_profile_managment_system.Forms.Session
                 PatientName.Text = patient_Table.patientName.PatientName;
             }
         }
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void PatientName_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Therapy_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

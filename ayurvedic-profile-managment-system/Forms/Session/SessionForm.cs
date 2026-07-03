@@ -65,9 +65,11 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
         void GridStyle()
         {
-            SessionGridView.Font = new Font("Segoe UI", 11);
+            SessionGridView.Font = new Font("Segoe UI", 10);
             SessionGridView.ColumnHeadersDefaultCellStyle.Font =
-                new Font("Segoe UI", 12, FontStyle.Bold);
+                new Font("Segoe UI", 10, FontStyle.Bold);
+            SessionGridView.AlternatingRowsDefaultCellStyle.Font =
+                new Font("Segoe UI", 10, FontStyle.Regular);
             SessionGridView.RowTemplate.Height = 35;
 
             SessionGridView.RowsDefaultCellStyle.BackColor = Color.White;
@@ -76,7 +78,9 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
             SessionGridView.EnableHeadersVisualStyles = false;
             SessionGridView.ColumnHeadersDefaultCellStyle.BackColor =
-                ColorTranslator.FromHtml("#43A047");
+                ColorTranslator.FromHtml("#245624");
+            SessionGridView.ColumnHeadersDefaultCellStyle.SelectionBackColor =
+                ColorTranslator.FromHtml("#245624");
             SessionGridView.ColumnHeadersDefaultCellStyle.ForeColor =
                 Color.White;
         }
@@ -100,6 +104,16 @@ namespace ayurvedic_profile_managment_system.Forms.Session
                 MessageBox.Show("Please Select a row.");
             }
             RefreshForm();
+        }
+
+        private void SessionGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
