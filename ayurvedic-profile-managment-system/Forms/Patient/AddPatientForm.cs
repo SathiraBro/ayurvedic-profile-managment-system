@@ -52,6 +52,9 @@ namespace ayurvedic_profile_managment_system
 
         }
 
+        private void Gender_SelectedIndexChanged(object sender, EventArgs e)
+        {
 
+        }
     }
 }

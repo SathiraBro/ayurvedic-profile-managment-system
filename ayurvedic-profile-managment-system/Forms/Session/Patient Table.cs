@@ -46,9 +46,11 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
         void GridStyle()
         {
-            PatientGridView.Font = new Font("Segoe UI", 11);
+            PatientGridView.Font = new Font("Segoe UI", 10);
             PatientGridView.ColumnHeadersDefaultCellStyle.Font =
-                new Font("Segoe UI", 12, FontStyle.Bold);
+                new Font("Segoe UI", 10, FontStyle.Bold);
+            PatientGridView.AlternatingRowsDefaultCellStyle.Font =
+                new Font("Segoe UI", 10, FontStyle.Regular);
             PatientGridView.RowTemplate.Height = 35;
 
             PatientGridView.RowsDefaultCellStyle.BackColor = Color.White;
@@ -57,9 +59,33 @@ namespace ayurvedic_profile_managment_system.Forms.Session
 
             PatientGridView.EnableHeadersVisualStyles = false;
             PatientGridView.ColumnHeadersDefaultCellStyle.BackColor =
-                ColorTranslator.FromHtml("#43A047");
+                ColorTranslator.FromHtml("#245624");
+            PatientGridView.ColumnHeadersDefaultCellStyle.SelectionBackColor =
+                ColorTranslator.FromHtml("#245624");
             PatientGridView.ColumnHeadersDefaultCellStyle.ForeColor =
                 Color.White;
+        }
+
+        private void SearchBtn_Click(object sender, EventArgs e)
+        {
+            string name = SearchBox.Text;
+
+            PatientGridView.DataSource = patientRepository.SearchPatient(name);
+        }
+
+        private void PatientGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void guna2Button1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
