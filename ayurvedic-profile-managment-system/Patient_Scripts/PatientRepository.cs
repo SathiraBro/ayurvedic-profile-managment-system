@@ -2,6 +2,7 @@
 using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Drawing;
 
 
 namespace ayurvedic_profile_managment_system
@@ -74,7 +75,24 @@ namespace ayurvedic_profile_managment_system
 
             return dt;
         }
+        public List<Patient> GetSearchPatient(DataTable dt)
+        {
 
+            List<Patient> patients = new List<Patient>();
+            Database db = new Database();
+            SqlConnection con = db.GetConnection();
+
+            foreach (DataRow row in dt.Rows)
+            {
+                Patient patient = new Patient(row["p_name"].ToString(), Convert.ToInt32(row["p_age"]), row["p_gender"].ToString(), Convert.ToInt32(row["p_number"]), row["p_address"].ToString());
+
+                patient.SetID(Convert.ToInt32(row["ID"]));
+
+                patients.Add(patient);
+            }
+
+            return patients;
+        }
         public List<Patient> GetPatients()
         {
             List<Patient> patients = new List<Patient>();

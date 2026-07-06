@@ -32,6 +32,7 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             this.guna2Panel1 = new Guna.UI2.WinForms.Guna2Panel();
             this.SearchBtn = new Guna.UI2.WinForms.Guna2ImageButton();
             this.label2 = new System.Windows.Forms.Label();
@@ -99,8 +100,9 @@
             this.SearchBox.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
             this.SearchBox.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.SearchBox.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.SearchBox.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.SearchBox.FocusedState.BorderColor = System.Drawing.Color.LightGreen;
             this.SearchBox.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.SearchBox.ForeColor = System.Drawing.Color.Black;
             this.SearchBox.HoverState.BorderColor = System.Drawing.Color.Green;
             this.SearchBox.IconRight = global::ayurvedic_profile_managment_system.Properties.Resources.search;
             this.SearchBox.IconRightOffset = new System.Drawing.Point(5, 0);
@@ -148,7 +150,7 @@
             dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.Black;
             this.PatientGridView.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
             this.PatientGridView.ColumnHeadersHeight = 40;
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
             dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             dataGridViewCellStyle3.ForeColor = System.Drawing.Color.Black;
@@ -157,13 +159,15 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.PatientGridView.DefaultCellStyle = dataGridViewCellStyle3;
             this.PatientGridView.GridColor = System.Drawing.Color.FromArgb(((int)(((byte)(229)))), ((int)(((byte)(231)))), ((int)(((byte)(235)))));
-            this.PatientGridView.Location = new System.Drawing.Point(39, 179);
+            this.PatientGridView.Location = new System.Drawing.Point(39, 180);
             this.PatientGridView.MultiSelect = false;
             this.PatientGridView.Name = "PatientGridView";
             this.PatientGridView.ReadOnly = true;
             this.PatientGridView.RowHeadersVisible = false;
             this.PatientGridView.RowHeadersWidth = 51;
             this.PatientGridView.RowHeadersWidthSizeMode = System.Windows.Forms.DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            this.PatientGridView.RowsDefaultCellStyle = dataGridViewCellStyle4;
             this.PatientGridView.RowTemplate.DefaultCellStyle.BackColor = System.Drawing.Color.White;
             this.PatientGridView.RowTemplate.Height = 24;
             this.PatientGridView.Size = new System.Drawing.Size(1194, 445);
@@ -189,6 +193,7 @@
             // AddBtn
             // 
             this.AddBtn.Animated = true;
+            this.AddBtn.BackColor = System.Drawing.Color.Transparent;
             this.AddBtn.BorderRadius = 8;
             this.AddBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AddBtn.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -214,6 +219,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
+            this.BackgroundImage = global::ayurvedic_profile_managment_system.Properties.Resources.ChatGPT_Image_Jul_5__2026__11_59_47_PM;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.ClientSize = new System.Drawing.Size(1252, 730);
             this.Controls.Add(this.AddBtn);
             this.Controls.Add(this.PatientGridView);
@@ -223,6 +230,7 @@
             this.Margin = new System.Windows.Forms.Padding(4);
             this.MinimizeBox = false;
             this.Name = "Patient_Table";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Patient_Table";
             this.Load += new System.EventHandler(this.Patient_Table_Load);
             this.guna2Panel1.ResumeLayout(false);

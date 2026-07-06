@@ -69,8 +69,10 @@ namespace ayurvedic_profile_managment_system.Forms.Session
         private void SearchBtn_Click(object sender, EventArgs e)
         {
             string name = SearchBox.Text;
+            DataTable dt = patientRepository.SearchPatient(name);
+            patientRepository.GetSearchPatient(dt);
 
-            PatientGridView.DataSource = patientRepository.SearchPatient(name);
+            PatientGridView.DataSource = patientRepository.GetSearchPatient(dt);
         }
 
         private void PatientGridView_CellContentClick(object sender, DataGridViewCellEventArgs e)

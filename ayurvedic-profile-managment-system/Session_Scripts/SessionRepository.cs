@@ -75,6 +75,33 @@ namespace ayurvedic_profile_managment_system
             return dt;
         }
 
+        public List<TherapySession> GetSearchSession(DataTable dt)
+        {
+            List<TherapySession> sessions = new List<TherapySession>();
+
+            Database db = new Database();
+            SqlConnection con = db.GetConnection();
+
+            SqlDataAdapter da = new SqlDataAdapter(
+                "SELECT * FROM SessionDetails", con);
+
+            foreach (DataRow row in dt.Rows)
+            {
+                TherapySession session = new TherapySession(
+                    row["patient_name"].ToString(),
+                    row["therapy_type"].ToString(),
+                    Convert.ToDateTime(row["session_date"]),
+                    (TimeSpan)row["session_time"]
+                );
+
+                session.SessionID = Convert.ToInt32(row["session_id"]);
+
+                sessions.Add(session);
+            }
+
+            return sessions;
+        }
+
         public List<TherapySession> GetSessions()
         {
             List<TherapySession> sessions = new List<TherapySession>();
