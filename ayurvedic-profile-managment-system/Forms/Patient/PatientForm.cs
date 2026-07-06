@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Guna.UI2.WinForms;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -83,6 +84,9 @@ namespace ayurvedic_profile_managment_system
                 ColorTranslator.FromHtml("#245624");
             PatientGridView.ColumnHeadersDefaultCellStyle.ForeColor =
                 Color.White;
+           
+
+
         }
 
         private void UpdateBtn_Click(object sender, EventArgs e)
@@ -111,8 +115,10 @@ namespace ayurvedic_profile_managment_system
         private void SearchBtn_Click(object sender, EventArgs e)
         {
             string name = SearchBox.Text;
+            DataTable dt = patientRepository.SearchPatient(name);
+            patientRepository.GetSearchPatient(dt);
 
-            PatientGridView.DataSource = patientRepository.SearchPatient(name);
+            PatientGridView.DataSource = patientRepository.GetSearchPatient(dt); 
         }
 
         private void SearchBox_TextChanged(object sender, EventArgs e)

@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Drawing;
 using System.Windows.Forms;
 
@@ -40,8 +41,8 @@ namespace ayurvedic_profile_managment_system.Forms.Session
         private void SearchBtn_Click(object sender, EventArgs e)
         {
             string name = SearchBox.Text;
-
-            SessionGridView.DataSource = sessionRepository.SearchSession(name);
+            DataTable dt = sessionRepository.SearchSession(name);
+            SessionGridView.DataSource = sessionRepository.GetSearchSession(dt);
         }
 
         void RefreshForm()

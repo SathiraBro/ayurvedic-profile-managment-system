@@ -46,8 +46,9 @@
             // label1
             // 
             this.label1.AutoSize = true;
+            this.label1.BackColor = System.Drawing.Color.Transparent;
             this.label1.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(35, 132);
+            this.label1.Location = new System.Drawing.Point(35, 168);
             this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(119, 23);
@@ -57,8 +58,9 @@
             // label3
             // 
             this.label3.AutoSize = true;
+            this.label3.BackColor = System.Drawing.Color.Transparent;
             this.label3.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(35, 227);
+            this.label3.Location = new System.Drawing.Point(35, 263);
             this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(118, 23);
@@ -68,8 +70,9 @@
             // label2
             // 
             this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.Transparent;
             this.label2.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(38, 327);
+            this.label2.Location = new System.Drawing.Point(38, 363);
             this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(111, 23);
@@ -79,8 +82,9 @@
             // label4
             // 
             this.label4.AutoSize = true;
+            this.label4.BackColor = System.Drawing.Color.Transparent;
             this.label4.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(279, 327);
+            this.label4.Location = new System.Drawing.Point(279, 363);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(113, 23);
@@ -90,8 +94,9 @@
             // label7
             // 
             this.label7.AutoSize = true;
+            this.label7.BackColor = System.Drawing.Color.Transparent;
             this.label7.Font = new System.Drawing.Font("Segoe UI Semibold", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.Location = new System.Drawing.Point(36, 72);
+            this.label7.Location = new System.Drawing.Point(39, 79);
             this.label7.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(186, 17);
@@ -101,18 +106,20 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Segoe UI", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.BackColor = System.Drawing.Color.Transparent;
+            this.label8.Font = new System.Drawing.Font("Segoe UI", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(66)))), ((int)(((byte)(36)))));
             this.label8.Location = new System.Drawing.Point(32, 31);
             this.label8.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(290, 38);
+            this.label8.Size = new System.Drawing.Size(343, 45);
             this.label8.TabIndex = 37;
             this.label8.Text = "Add Therapy Session";
             // 
             // PatientName
             // 
             this.PatientName.Animated = true;
+            this.PatientName.BackColor = System.Drawing.Color.Transparent;
             this.PatientName.BorderRadius = 8;
             this.PatientName.Cursor = System.Windows.Forms.Cursors.IBeam;
             this.PatientName.DefaultText = "";
@@ -124,7 +131,7 @@
             this.PatientName.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.PatientName.ForeColor = System.Drawing.Color.Black;
             this.PatientName.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(86)))), ((int)(((byte)(36)))));
-            this.PatientName.Location = new System.Drawing.Point(36, 159);
+            this.PatientName.Location = new System.Drawing.Point(36, 195);
             this.PatientName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.PatientName.Name = "PatientName";
             this.PatientName.PlaceholderText = "Enter Patient Name";
@@ -155,7 +162,7 @@
             "Janu Vast",
             "Pizhichil",
             "Steam Therapy"});
-            this.Therapy.Location = new System.Drawing.Point(36, 257);
+            this.Therapy.Location = new System.Drawing.Point(36, 293);
             this.Therapy.Name = "Therapy";
             this.Therapy.Size = new System.Drawing.Size(329, 36);
             this.Therapy.TabIndex = 39;
@@ -172,7 +179,7 @@
             this.SessionDate.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.SessionDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
             this.SessionDate.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(86)))), ((int)(((byte)(36)))));
-            this.SessionDate.Location = new System.Drawing.Point(39, 353);
+            this.SessionDate.Location = new System.Drawing.Point(39, 389);
             this.SessionDate.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.SessionDate.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.SessionDate.Name = "SessionDate";
@@ -190,7 +197,7 @@
             this.SessionTime.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.SessionTime.Format = System.Windows.Forms.DateTimePickerFormat.Time;
             this.SessionTime.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(86)))), ((int)(((byte)(36)))));
-            this.SessionTime.Location = new System.Drawing.Point(281, 353);
+            this.SessionTime.Location = new System.Drawing.Point(281, 389);
             this.SessionTime.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.SessionTime.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.SessionTime.Name = "SessionTime";
@@ -201,6 +208,7 @@
             // PatientSelect
             // 
             this.PatientSelect.Animated = true;
+            this.PatientSelect.BackColor = System.Drawing.Color.Transparent;
             this.PatientSelect.BorderRadius = 8;
             this.PatientSelect.Cursor = System.Windows.Forms.Cursors.Hand;
             this.PatientSelect.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -212,7 +220,7 @@
             this.PatientSelect.ForeColor = System.Drawing.Color.White;
             this.PatientSelect.HoverState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(107)))), ((int)(((byte)(47)))));
             this.PatientSelect.ImageOffset = new System.Drawing.Point(-3, 0);
-            this.PatientSelect.Location = new System.Drawing.Point(386, 159);
+            this.PatientSelect.Location = new System.Drawing.Point(386, 195);
             this.PatientSelect.Margin = new System.Windows.Forms.Padding(4);
             this.PatientSelect.Name = "PatientSelect";
             this.PatientSelect.Size = new System.Drawing.Size(184, 40);
@@ -223,6 +231,7 @@
             // AddPatientBtn
             // 
             this.AddPatientBtn.Animated = true;
+            this.AddPatientBtn.BackColor = System.Drawing.Color.Transparent;
             this.AddPatientBtn.BorderRadius = 8;
             this.AddPatientBtn.Cursor = System.Windows.Forms.Cursors.Hand;
             this.AddPatientBtn.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -248,6 +257,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
+            this.BackgroundImage = global::ayurvedic_profile_managment_system.Properties.Resources.ChatGPT_Image_Jul_5__2026__11_59_47_PM;
+            this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.ClientSize = new System.Drawing.Size(589, 647);
             this.Controls.Add(this.AddPatientBtn);
             this.Controls.Add(this.PatientSelect);
@@ -266,6 +277,7 @@
             this.Margin = new System.Windows.Forms.Padding(4);
             this.MaximizeBox = false;
             this.Name = "AddSessionForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "AddSessionForm";
             this.ResumeLayout(false);
             this.PerformLayout();

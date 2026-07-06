@@ -63,6 +63,16 @@ namespace ayurvedic_profile_managment_system.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap ChatGPT_Image_Jul_5__2026__11_59_47_PM {
+            get {
+                object obj = ResourceManager.GetObject("ChatGPT Image Jul 5, 2026, 11_59_47 PM", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_chart_100 {
             get {
                 object obj = ResourceManager.GetObject("icons8-chart-100", resourceCulture);
@@ -196,6 +206,16 @@ namespace ayurvedic_profile_managment_system.Properties {
         internal static System.Drawing.Bitmap icons8_save_100 {
             get {
                 object obj = ResourceManager.GetObject("icons8-save-100", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_save_1001 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-save-1001", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
