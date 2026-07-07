@@ -2,7 +2,6 @@
 using System;
 using System.Collections.Generic;
 using System.Data;
-using static System.Collections.Specialized.BitVector32;
 
 namespace ayurvedic_profile_managment_system
 {

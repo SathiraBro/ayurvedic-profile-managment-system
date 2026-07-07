@@ -103,7 +103,6 @@ namespace ayurvedic_profile_managment_system
                     patientRepository.UpdatePatient(selecetedPatient.ID, updatePatientForm.updatePatient);
                    
                 }
-
             }
             else
             {
@@ -116,7 +115,6 @@ namespace ayurvedic_profile_managment_system
         {
             string name = SearchBox.Text;
             DataTable dt = patientRepository.SearchPatient(name);
-            patientRepository.GetSearchPatient(dt);
 
             PatientGridView.DataSource = patientRepository.GetSearchPatient(dt); 
         }
